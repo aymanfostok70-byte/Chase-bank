@@ -1,0 +1,22 @@
+{
+  "name": "chase-bank-demo",
+  "version": "1.0.0",
+  "description": "Chase Bank replica demo application",
+  "main": "index.php",
+  "scripts": {
+    "build": "echo 'Chase Bank demo - PHP project, no build required'",
+    "start": "echo 'Start using XAMPP or php -S localhost:8000'",
+    "test": "echo 'No tests configured'"
+  },
+  "keywords": [
+    "chase",
+    "banking",
+    "demo",
+    "php"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
