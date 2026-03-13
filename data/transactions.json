@@ -1,0 +1,72 @@
+[
+  {
+    "id": "txn_001",
+    "from_account": "acc_001",
+    "to_account": "acc_002",
+    "amount": 500.00,
+    "type": "transfer",
+    "description": "Transfer to Savings",
+    "timestamp": "2024-03-08T14:30:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "txn_002",
+    "from_account": "acc_001",
+    "to_account": null,
+    "amount": 150.00,
+    "type": "purchase",
+    "description": "Starbucks Coffee",
+    "timestamp": "2024-03-07T10:15:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "txn_003",
+    "from_account": null,
+    "to_account": "acc_001",
+    "amount": 2500.00,
+    "type": "deposit",
+    "description": "Salary Deposit",
+    "timestamp": "2024-03-06T09:00:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "txn_004",
+    "from_account": "acc_001",
+    "to_account": null,
+    "amount": 89.99,
+    "type": "purchase",
+    "description": "Amazon Purchase",
+    "timestamp": "2024-03-05T16:45:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "txn_005",
+    "from_account": "acc_003",
+    "to_account": null,
+    "amount": 200.00,
+    "type": "purchase",
+    "description": "Grocery Store",
+    "timestamp": "2024-03-08T13:20:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "txn_006",
+    "from_account": "acc_003",
+    "to_account": "acc_004",
+    "amount": 1000.00,
+    "type": "transfer",
+    "description": "Transfer to Savings",
+    "timestamp": "2024-03-07T11:30:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "txn_007",
+    "from_account": null,
+    "to_account": "acc_003",
+    "amount": 3000.00,
+    "type": "deposit",
+    "description": "Salary Deposit",
+    "timestamp": "2024-03-06T09:00:00Z",
+    "status": "completed"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "acc_001",
+    "user_id": "user_001",
+    "type": "Checking",
+    "name": "John's Checking",
+    "account_number": "****9876",
+    "balance": 2850.50,
+    "routing_number": "021000021",
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "acc_002",
+    "user_id": "user_001",
+    "type": "Savings",
+    "name": "John's Savings",
+    "account_number": "****5432",
+    "balance": 12500.00,
+    "routing_number": "021000021",
+    "created_at": "2024-01-16T11:00:00Z"
+  },
+  {
+    "id": "acc_003",
+    "user_id": "user_002",
+    "type": "Checking",
+    "name": "Jane's Checking",
+    "account_number": "****1234",
+    "balance": 5420.75,
+    "routing_number": "021000021",
+    "created_at": "2024-02-20T14:45:00Z"
+  },
+  {
+    "id": "acc_004",
+    "user_id": "user_002",
+    "type": "Savings",
+    "name": "Jane's Savings",
+    "account_number": "****7890",
+    "balance": 25000.00,
+    "routing_number": "021000021",
+    "created_at": "2024-02-21T15:00:00Z"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "user_001",
+    "email": "john@chase.demo",
+    "password": "$2y$10$YXJlYWxseWdvb2Rwb3d4ZWRodWw0YTZhQkJ6T3ZjWHI1M1FRVm5Iy",
+    "name": "John Smith",
+    "accounts": ["acc_001", "acc_002"],
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "user_002",
+    "email": "jane@chase.demo",
+    "password": "$2y$10$YXJlYWxseWdvb2Rwb3d4ZWRodWw0YTZhQkJ6T3ZjWHI1M1FRVm5Iy",
+    "name": "Jane Doe",
+    "accounts": ["acc_003", "acc_004"],
+    "created_at": "2024-02-20T14:45:00Z"
+  }
+]
